@@ -187,7 +187,8 @@ The final project contains:
 
 The SQL analysis is performed using Google Colab.
 
-**Notebook Link:** [Insert your shared Google Colab URL here]
+**Notebook Link:**https://colab.research.google.com/drive/1m5ogSYo18p6pIvPlMvHK-lDw6g4UAxpq?usp=sharing
+
 
 The notebook contains database setup, CSV imports, SQL query execution, and displayed results.
 
